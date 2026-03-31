@@ -1,0 +1,33 @@
+{
+  "name": "poc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "proxy": "cypress run --spec 'cypress/e2e/pxp_proxy/*.spec.ts' --browser chrome",
+    "proxy_test": "npm run proxy",
+    "home": "cypress run --spec 'cypress/e2e/home_page/*.spec.ts' --browser chrome",
+    "home_test": "npm run home",
+    "search": "cypress run --spec 'cypress/e2e/search_page/*.spec.ts' --browser chrome",
+    "search_test": "npm run search",
+    "profile": "cypress run --spec 'cypress/e2e/profile_page/*.spec.ts' --browser chrome",
+    "profile_test": "npm run profile",
+    "pathway": "cypress run --spec 'cypress/e2e/pathway/*.spec.ts' --browser chrome",
+    "pathway_test": "npm run pathway"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "clipboardy": "^3.0.0",
+    "cypress": "^7.4.0",
+    "cypress-xpath": "^1.6.2",
+    "mocha-xunit-reporter": "^2.3.0",
+    "typescript": "^4.4.3"
+  },
+  "dependencies": {
+    "@cypress/environment": "^1.1.6",
+    "@cypress/reporter": "^1.1.6",
+    "cypress-wait-until": "^1.7.2"
+  }
+}

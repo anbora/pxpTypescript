@@ -1,0 +1,15 @@
+{
+    "baseUrl": "https://cdg-sl4-pilot.csod.com/",
+    "integrationFolder": "cypress/e2e",
+    "defaultCommandTimeout": 10000,
+    "env": {
+        "urlPrefix": "/ui/career-explorer/home",
+        "portal": "CDG-PIL-SEC-QA-EPM-NZ",
+        "adminUser": "ccadmin",
+        "managerUserFirstName": "CC",
+        "managerUserLastName": "Manager",
+        "adminUserFirstName": "CC",
+        "adminUserLastName": "Admin"
+    },
+    "videoCompression": false
+}

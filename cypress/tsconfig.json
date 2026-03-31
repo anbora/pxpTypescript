@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+      "target": "ES2015",
+      "lib": ["dom", "ES2015"],
+      "types": ["cypress"],
+      "module": "ES6"
+    },
+    "include": ["**/*.ts"],
+    "noEmitOnError": true
+
+  }
